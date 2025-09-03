@@ -1,41 +1,36 @@
-# Prerequisites
-*.d
+# 忽略第三方文件
+matlab/A_thirdParty/
 
-# Compiled Object files
-*.slo
-*.lo
+# 编译输出
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
 *.a
+*.so
+*.dll
 *.lib
-
-# Executables
 *.exe
 *.out
 *.app
+*.ptx
+*.cubin
+*.fatbin
+*.txt
+# 临时文件
+*.log
+*.tmp
+*.temp
+*.dat
+*_temp.txt
+*.txt
+*.mat
+# 仅保留源代码和CMake配置
+# !*.cu
+# !*.cuh
+# !*.h
+# !*.cpp
+# !*.c
+# !*.m
 
-# debug information files
-*.dwo
+
+
+
